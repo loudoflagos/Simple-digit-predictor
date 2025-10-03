@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 
 # Load MNIST dataset from openMLn (you can also use sklearn's inbuilt datasets)
 mnist = fetch_openml('mnist_784', version=1)
-
+print("Samuel")
 # Data preprocessing
 x = mnist['data'] / 255.0 # Normalize the data (pixels between 0 and 1)
 y = mnist['target'].astype(int) # Labels (digist 0-9)
